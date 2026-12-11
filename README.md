@@ -1,1 +1,0 @@
-# irpa-ai-clipper-pro
